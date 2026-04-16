@@ -1,0 +1,19 @@
+{
+  "name": "ytm-lambda",
+  "version": "1.0.0",
+  "description": "YTM Lambda function for EventBridge trigger",
+  "main": "index.js",
+  "scripts": {
+    "test": "node tester.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.400.0",
+    "aws-sdk": "^2.1693.0",
+    "kafkajs": "^2.2.4",
+    "pdfkit": "^0.17.2",
+    "sequelize": "^6.35.0",
+    "tedious": "^16.6.0"
+  },
+  "author": "Yogalakshmi P",
+  "license": "ISC"
+}
